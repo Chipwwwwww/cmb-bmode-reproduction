@@ -1,0 +1,15 @@
+{
+  "seed": 2026122603,
+  "trials": 1200,
+  "inactive": 150,
+  "max_congruence_error": 1.1415354081586503e-13,
+  "min_added_eigenvalue": 0.03137341899549886,
+  "min_order_margin": -1.3989184444114287e-15,
+  "nonconvex": {
+    "n": 1500,
+    "P": 0.2,
+    "level": 0.05,
+    "union_power_lower": 0.9990197432139192,
+    "hull_power": 0.05
+  }
+}

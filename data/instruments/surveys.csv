@@ -1,0 +1,6 @@
+instrument,label,f_sky,ell_min,ell_max,A_L,fg_region,sync_ref_ghz,preliminary,source,note
+litebird2022,LiteBIRD (PTEP 2022),0.495,2,191,1.0,LR52,30,no,arXiv:2202.02773,mask 0.495 and ell 2-191 as in the likelihood section; no delensing
+litebird2026,LiteBIRD (2026 concept),0.495,2,191,1.0,LR52,30,yes,arXiv:2607.25285,bands and noise from the published figure; sky cut and multipole range copied from the 2022 paper
+so_goal_opt,SO-SAT (goal + optimistic 1/f),0.10,30,300,1.0,SO,23,no,arXiv:2302.04276,no delensing (A_L=0.5 is the paper's delensed case)
+so_base_pess,SO-SAT (baseline + pessimistic 1/f),0.10,30,300,1.0,SO,23,no,arXiv:2302.04276,no delensing
+s4_sat,CMB-S4 SAT,0.03,30,300,0.08,BK,23,no,arXiv:2502.04300,residual lensing 0.08 from the quoted delensing efficiency of about 92 per cent; the 20 GHz LAT band is not used

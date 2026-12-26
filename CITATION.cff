@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or its derived data, please cite this version."
+type: software
+title: "Multifrequency B-mode detection under foreground covariance bounds"
+authors:
+  - family-names: Lin
+    given-names: Cheng-Yen
+version: "1.0.0"
+date-released: 2026-12-26
+repository-code: "https://github.com/Chipwwwwww/cmb-bmode-reproduction"
+abstract: >-
+  Code and numerical data for power calculations with bounded foreground
+  covariance, including independent Gaussian-mode calculations, calibrated
+  forecasts and stress tests with fixed simulated Galactic skies.
+keywords:
+  - cosmic microwave background
+  - B-mode polarization
+  - minimax testing
+  - foreground covariance

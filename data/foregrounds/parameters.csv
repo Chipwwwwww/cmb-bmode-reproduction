@@ -1,0 +1,5 @@
+key,value,unit,source,locator,status,note
+A_d_so,28,uK2,arXiv:2302.04276,BB dust D_ell at ell=80 and 353 GHz in the SO-SAT patch,read,slope alpha = -0.16
+A_s_so,1.6,uK2,arXiv:2302.04276,BB synchrotron D_ell at ell=80 and 23 GHz in the SO-SAT patch,read,slope alpha = -0.93
+A_d_bk,4.4,uK2,arXiv:2110.00483,BK18: 4.4 (+0.8 -0.7) at 353 GHz and ell=80,read,CMB-S4 forecasts (2008.12619) use 4.25
+A_s_bk18_limit,1.4,uK2,arXiv:2110.00483,BK18: 95 per cent upper limit at 23 GHz and ell=80,read,maximum-likelihood value 0.6

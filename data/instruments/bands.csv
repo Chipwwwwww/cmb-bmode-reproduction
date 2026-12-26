@@ -1,0 +1,48 @@
+instrument,nu_ghz,fwhm_arcmin,noise_uk_arcmin,ell_knee,alpha_knee,source,locator,status
+litebird2022,40,70.5,37.42,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined per band),read
+litebird2022,50,58.5,33.46,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined per band),read
+litebird2022,60,51.1,21.31,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined per band),read
+litebird2022,68,47.1,16.87,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined; larger of the two beams),read
+litebird2022,78,43.8,12.07,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined; larger of the two beams),read
+litebird2022,89,41.5,11.30,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined; larger of the two beams),read
+litebird2022,100,37.8,6.56,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined; larger of the two beams),read
+litebird2022,119,33.6,4.58,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined; larger of the two beams),read
+litebird2022,140,30.8,4.79,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined; larger of the two beams),read
+litebird2022,166,28.9,5.57,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined per band),read
+litebird2022,195,28.6,5.85,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined; larger of the two beams),read
+litebird2022,235,24.7,10.79,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined per band),read
+litebird2022,280,22.5,13.80,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined per band),read
+litebird2022,337,20.9,21.95,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined per band),read
+litebird2022,402,17.9,47.45,0,0,arXiv:2202.02773,table of LiteBIRD sensitivities (combined per band),read
+litebird2026,40,53.4,122.7,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,50,42.5,43.88,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,61,37.8,28.57,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,77,29.9,11.71,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,94,22.6,7.019,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,118,18.5,4.576,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,145,15.6,5.198,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,182,13.1,5.176,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,217,10.3,12.36,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,280,8.0,16.11,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,334,7.6,29.61,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+litebird2026,402,6.3,134.1,0,0,arXiv:2607.25285,"Fig. 2 (vector graphic, read by scripts/read_litebird2026.py; example configuration, not final); beam from IN2P3 indico 36914 slide 8 (range 53-6 arcmin confirmed in Table 2)",preliminary
+so_goal_opt,27,91,33,15,-2.4,arXiv:2302.04276,SAT instrument table (goal white noise; optimistic 1/f),read
+so_goal_opt,39,63,22,15,-2.4,arXiv:2302.04276,SAT instrument table (goal white noise; optimistic 1/f),read
+so_goal_opt,93,30,2.5,25,-2.5,arXiv:2302.04276,SAT instrument table (goal white noise; optimistic 1/f),read
+so_goal_opt,145,17,2.8,25,-3.0,arXiv:2302.04276,SAT instrument table (goal white noise; optimistic 1/f),read
+so_goal_opt,225,11,5.5,35,-3.0,arXiv:2302.04276,SAT instrument table (goal white noise; optimistic 1/f),read
+so_goal_opt,280,9,14,40,-3.0,arXiv:2302.04276,SAT instrument table (goal white noise; optimistic 1/f),read
+so_base_pess,27,91,46,30,-2.4,arXiv:2302.04276,SAT instrument table (baseline white noise; pessimistic 1/f),read
+so_base_pess,39,63,28,30,-2.4,arXiv:2302.04276,SAT instrument table (baseline white noise; pessimistic 1/f),read
+so_base_pess,93,30,3.5,50,-2.5,arXiv:2302.04276,SAT instrument table (baseline white noise; pessimistic 1/f),read
+so_base_pess,145,17,4.4,50,-3.0,arXiv:2302.04276,SAT instrument table (baseline white noise; pessimistic 1/f),read
+so_base_pess,225,11,8.4,70,-3.0,arXiv:2302.04276,SAT instrument table (baseline white noise; pessimistic 1/f),read
+so_base_pess,280,9,21,100,-3.0,arXiv:2302.04276,SAT instrument table (baseline white noise; pessimistic 1/f),read
+s4_sat,30,73,3.53,60,-1.7,arXiv:2502.04300,SAT noise specification table,read
+s4_sat,40,73,4.46,60,-1.7,arXiv:2502.04300,SAT noise specification table,read
+s4_sat,85,26,0.88,60,-1.7,arXiv:2502.04300,SAT noise specification table,read
+s4_sat,95,23,0.78,60,-1.7,arXiv:2502.04300,SAT noise specification table,read
+s4_sat,145,26,1.23,60,-3.0,arXiv:2502.04300,SAT noise specification table,read
+s4_sat,155,23,1.34,60,-3.0,arXiv:2502.04300,SAT noise specification table,read
+s4_sat,220,13,3.48,60,-3.0,arXiv:2502.04300,SAT noise specification table,read
+s4_sat,270,13,5.97,60,-3.0,arXiv:2502.04300,SAT noise specification table,read
